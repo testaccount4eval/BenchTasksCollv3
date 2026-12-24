@@ -1,0 +1,1 @@
+Included implemented task. Source: `toolathlon/BenchTasksCollv3` branch `junxian_dev`, `tasks/junxian/social-connector`.

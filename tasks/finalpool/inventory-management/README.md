@@ -1,0 +1,1 @@
+Included implemented task. Source: `toolathlon/BenchTasksCollv3` branch `jl_dev`, `tasks/jl/inventory-management`.

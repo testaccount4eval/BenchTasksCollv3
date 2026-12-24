@@ -1,0 +1,1 @@
+Included implemented task. Source: `toolathlon/BenchTasksCollv3` branch `lv`, `tasks/lv/analytics-dashboard`.
